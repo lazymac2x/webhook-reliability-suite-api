@@ -1,0 +1,7 @@
+name = "webhook-reliability-suite-worker"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+routes = [
+  { pattern = "api.lazy-mac.com/webhook-reliability-suite/*", zone_name = "lazy-mac.com" }
+]

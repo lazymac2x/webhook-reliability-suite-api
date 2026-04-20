@@ -1,0 +1,6 @@
+name: webhook-reliability-suite-api
+description: "Production급 Webhook 안정성 보장: 지수 백오프 재시도 정책, 데드레터 큐, 상태 추적 모니터링, 실패 시 자동 알림으로 99.9% 전달 보장. KV 저장소에 상태 유지로 장애 복구 자동화"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
